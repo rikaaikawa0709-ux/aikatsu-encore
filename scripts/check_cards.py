@@ -146,7 +146,20 @@ def collect_from_page(url, source, found, errors, expect_cards=False, discovered
             start = max(0, match.start() - 80)
             end = min(len(context_text), match.end() + 140)
             candidate = metadata_for(number, source, context_text[start:end], discovered_label)
-            found[number] = candidate
+            # 同じカードがカードリストとニュースの両方に出る場合は、
+            # 公式カードリスト由来の弾・分類情報をニュース由来の暫定情報で消さない。
+            previous = found.get(number, {})
+            if previous:
+                merged = dict(previous)
+                if source == "公式カードリスト" or source == "公式プロモーションカードリスト":
+                    merged.update({k: v for k, v in candidate.items() if v not in (None, "")})
+                else:
+                    for key, value in candidate.items():
+                        if merged.get(key) in (None, "") and value not in (None, ""):
+                            merged[key] = value
+                found[number] = merged
+            else:
+                found[number] = candidate
         if expect_cards and not matches:
             errors.append(f"カード番号を読み取れませんでした: {url}")
     except Exception as exc:
