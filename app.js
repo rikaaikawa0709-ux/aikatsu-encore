@@ -254,11 +254,20 @@ async function syncOfficialMetadata() {
         patch.brand = officialBrand;
       }
 
+      // 未設定・確認待ちの仮表示は、公式メタデータで更新する。
+      // 実際にユーザーが入力した値は上書きしない。
+      const placeholders = {
+        series: ["シリーズ未設定", "未設定", "確認待ち"],
+        rarity: ["レアリティ未確認", "未設定", "確認待ち"],
+        catalogGroup: ["新カード（分類確認待ち）", "新カード（情報確認待ち）", "分類確認待ち", "未設定"]
+      };
+
       for (const field of ["series", "rarity", "catalogGroup"]) {
         const current = String(card[field] || "").trim();
         const incoming = String(official[field] || "").trim();
+        const isPlaceholder = !current || (placeholders[field] || []).includes(current);
 
-        if (!current && incoming) {
+        if (incoming && isPlaceholder && current !== incoming) {
           patch[field] = incoming;
         }
       }
