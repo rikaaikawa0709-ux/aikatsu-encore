@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02 10:25",
+  "checkedAt": "2026-12-03 10:46",
   "cards": [
     {
       "cardNumber": "E1-01_PR",
@@ -811,6 +811,146 @@
       "source": "公式カードリスト"
     },
     {
+      "cardNumber": "E2-04_R",
+      "rarity": "R",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-05_R",
+      "rarity": "R",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-06_R",
+      "rarity": "R",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-07_R",
+      "rarity": "R",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-11_R",
+      "rarity": "R",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式ニュース",
+      "name": "レジェンダリーチェックセットアップ"
+    },
+    {
+      "cardNumber": "E2-12_R",
+      "rarity": "R",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式ニュース",
+      "name": "レジェンダリーチェックローファー"
+    },
+    {
+      "cardNumber": "E2-42_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-43_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-44_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-45_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-46_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-47_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-48_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-58_N",
+      "rarity": "N",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-59_N",
+      "rarity": "N",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-60_N",
+      "rarity": "N",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-66_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-67_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-68_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-69_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-70_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-71_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-72_PR",
+      "rarity": "PR",
+      "catalogGroup": "新カード（分類確認待ち）",
+      "source": "公式カードリスト"
+    },
+    {
       "cardNumber": "EP-001_N",
       "name": "ピンクステージベスト",
       "series": "プロモーション",
@@ -1148,12 +1288,28 @@
       "source": "公式プロモーションカードリスト"
     },
     {
+      "cardNumber": "EP-041_R",
+      "rarity": "R",
+      "series": "プロモーション",
+      "catalogGroup": "プロモーションカード",
+      "source": "公式ニュース",
+      "name": "レジェンダリーチェックリボン"
+    },
+    {
       "cardNumber": "EP-042_PR",
       "name": "たまごっちパラダイスカチューシャ",
       "series": "プロモーション",
       "rarity": "PR",
       "catalogGroup": "プロモーションカード",
       "source": "公式ニュース"
+    },
+    {
+      "cardNumber": "EP-076_N",
+      "rarity": "N",
+      "series": "プロモーション",
+      "catalogGroup": "プロモーションカード",
+      "source": "公式ニュース",
+      "name": "ピンクパレードベスト"
     }
   ]
 }
