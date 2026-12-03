@@ -11,12 +11,14 @@ CATALOG = ROOT / "card-catalog.js"
 OUTPUT = ROOT / "new-card-candidates.json"
 METADATA_OUTPUT = ROOT / "card-metadata.json"
 
-# 629001: 1弾、629002: パラレル、629901: プロモーションカード
-CARD_LIST_URLS = [
-    "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629001&display=1&sort=1",
-    "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002&display=1&sort=1",
-    "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901&display=1&sort=1",
-]
+# 弾のIDは公式サイト側で追加されるため、固定リストではなく
+# カードリスト画面の「弾数」プルダウンから毎回取得する。
+CARD_LIST_BASE_URL = "https://dcd.aikatsu.com/encore/cardlist/"
+FALLBACK_SERIES = {
+    "629001": "1弾",
+    "629002": "2弾",
+    "629901": "プロモーションカード",
+}
 NEWS_INDEX_URL = "https://dcd.aikatsu.com/encore/news/"
 
 # E1-01_PR / EP-042_PR / EP-042 PR などの表記ゆれに対応
@@ -59,14 +61,60 @@ def normalize_card_number(match):
     return f"{prefix}_{rarity}"
 
 
-def metadata_for(number, source, surrounding_text=""):
+def discover_card_list_urls(errors):
+    """公式カードリストの弾数選択肢を読み取り、新しい弾を自動発見する。"""
+    urls = {}
+    try:
+        html = fetch(CARD_LIST_BASE_URL)
+        # selectの属性順や改行に依存しないよう、option単位で解析する。
+        for option in re.finditer(r"<option\b([^>]*)>(.*?)</option>", html, re.I | re.S):
+            attrs, label_html = option.groups()
+            value_match = re.search(r"\bvalue\s*=\s*['\"]?(\d+)['\"]?", attrs, re.I)
+            if not value_match:
+                continue
+            series_id = value_match.group(1)
+            label = re.sub(r"<[^>]+>", " ", label_html)
+            label = " ".join(label.split())
+            if re.search(r"\d+\s*弾|プロモーション", label):
+                urls[series_id] = (label, f"{CARD_LIST_BASE_URL}?search=true&series={series_id}&display=1&sort=1")
+        # option以外のボタン・リンクでシリーズを切り替えるサイト構造にも対応。
+        for match in re.finditer(r"series=(\d+)", html, re.I):
+            series_id = match.group(1)
+            if series_id in urls:
+                continue
+            context = html[max(0, match.start() - 350):match.end() + 350]
+            labels = re.findall(r">([^<>]{1,40})<", context)
+            label = next((" ".join(x.split()) for x in labels if re.search(r"\d+\s*弾|プロモーション", x)), "")
+            if label:
+                urls[series_id] = (label, f"{CARD_LIST_BASE_URL}?search=true&series={series_id}&display=1&sort=1")
+    except Exception as exc:
+        errors.append(f"公式サイトから弾一覧を取得できませんでした: {exc}")
+
+    # 公式サイトの一時的な構造変更・通信失敗時にも既知シリーズの確認は継続。
+    for series_id, label in FALLBACK_SERIES.items():
+        urls.setdefault(series_id, (label, f"{CARD_LIST_BASE_URL}?search=true&series={series_id}&display=1&sort=1"))
+    return urls
+
+
+def series_details(number, discovered_label=""):
+    match = re.match(r"^E(\d+)-", number, re.I)
+    if match:
+        return f"{int(match.group(1))}弾", "通常カード"
+    if number.startswith("EP-"):
+        return "プロモーション", "プロモーションカード"
+    if discovered_label and "プロモーション" in discovered_label:
+        return "プロモーション", "プロモーションカード"
+    return discovered_label, "通常カード" if discovered_label else "新カード（分類確認待ち）"
+
+
+def metadata_for(number, source, surrounding_text="", discovered_label=""):
     rarity = number.rsplit("_", 1)[-1]
-    is_promo = number.startswith("EP-")
+    series, catalog_group = series_details(number, discovered_label)
     item = {
         "cardNumber": number,
         "rarity": rarity,
-        "series": "プロモーション" if is_promo else "",
-        "catalogGroup": "プロモーションカード" if is_promo else "新カード（分類確認待ち）",
+        "series": series,
+        "catalogGroup": catalog_group,
         "source": source,
     }
 
@@ -84,7 +132,7 @@ def metadata_for(number, source, surrounding_text=""):
     return item
 
 
-def collect_from_page(url, source, found, errors, expect_cards=False):
+def collect_from_page(url, source, found, errors, expect_cards=False, discovered_label=""):
     try:
         html = fetch(url)
         text = plain_text(html)
@@ -97,7 +145,7 @@ def collect_from_page(url, source, found, errors, expect_cards=False):
             number = normalize_card_number(match)
             start = max(0, match.start() - 80)
             end = min(len(context_text), match.end() + 140)
-            candidate = metadata_for(number, source, context_text[start:end])
+            candidate = metadata_for(number, source, context_text[start:end], discovered_label)
             found[number] = candidate
         if expect_cards and not matches:
             errors.append(f"カード番号を読み取れませんでした: {url}")
@@ -114,10 +162,12 @@ def main():
     found = {}
     errors = []
 
-    # 通常カード・パラレル・プロモーションの公式カードリストを確認
-    for url in CARD_LIST_URLS:
-        source = "公式プロモーションカードリスト" if "629901" in url else "公式カードリスト"
-        collect_from_page(url, source, found, errors, expect_cards=True)
+    # 公式サイトの弾数プルダウンから全シリーズを発見して巡回する。
+    # 新しい弾が追加されても、シリーズIDをコードへ手入力する必要はない。
+    series_urls = discover_card_list_urls(errors)
+    for series_id, (label, url) in series_urls.items():
+        source = "公式プロモーションカードリスト" if "プロモーション" in label else "公式カードリスト"
+        collect_from_page(url, source, found, errors, expect_cards=True, discovered_label=label)
 
     # 公式ニュース本文にもカード番号が記載されることがあるため、最新記事も確認
     try:
@@ -169,9 +219,15 @@ def main():
     catalog_by_number = {item["cardNumber"]: item for item in catalog_items}
     metadata_cards = []
     for number, item in found.items():
-        merged = dict(catalog_by_number.get(number, {}))
-        merged.update({key: value for key, value in item.items() if value not in (None, "")})
-        merged["cardNumber"] = number
+        merged = dict(item)
+        # カタログに手入力された名前・ブランド等は自動取得結果で上書きしない。
+        for key, value in catalog_by_number.get(number, {}).items():
+            if value not in (None, ""):
+                merged[key] = value
+        # カード番号・公式シリーズ分類・レアリティは検出結果を採用する。
+        for key in ("cardNumber", "series", "rarity", "catalogGroup"):
+            if item.get(key) not in (None, ""):
+                merged[key] = item[key]
         metadata_cards.append(merged)
     for number, item in catalog_by_number.items():
         if number not in found:
