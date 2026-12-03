@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03 19:03",
+  "checkedAt": "2026-12-03 19:29",
   "cards": [
     {
       "cardNumber": "E1-01_PR",
@@ -815,28 +815,35 @@
       "rarity": "R",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "スイートレストランシャツ",
+      "brand": "Angely Sugar"
     },
     {
       "cardNumber": "E2-05_R",
       "rarity": "R",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "スイートレストランスカート",
+      "brand": "Angely Sugar"
     },
     {
       "cardNumber": "E2-06_R",
       "rarity": "R",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "スイートレストランシューズ",
+      "brand": "Angely Sugar"
     },
     {
       "cardNumber": "E2-07_R",
       "rarity": "R",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "スイートレストランリボン"
     },
     {
       "cardNumber": "E2-11_R",
@@ -859,119 +866,144 @@
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "ローズボンボントップス",
+      "brand": "SPICY AGEHA"
     },
     {
       "cardNumber": "E2-43_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "ローズボンボンスカート",
+      "brand": "SPICY AGEHA"
     },
     {
       "cardNumber": "E2-44_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "ローズボンボンブーツ",
+      "brand": "SPICY AGEHA"
     },
     {
       "cardNumber": "E2-45_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "ローズボンボンヘアコサージュ",
+      "brand": "SPICY AGEHA"
     },
     {
       "cardNumber": "E2-46_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちプラネッツワンショルダー"
     },
     {
       "cardNumber": "E2-47_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちプラネッツスカート"
     },
     {
       "cardNumber": "E2-48_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちプラネッツサンダル"
     },
     {
       "cardNumber": "E2-58_N",
       "rarity": "N",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "ジングルベルのラブリーサンタスカート"
     },
     {
       "cardNumber": "E2-59_N",
       "rarity": "N",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "ジングルベルのラブリーサンタブーツ"
     },
     {
       "cardNumber": "E2-60_N",
       "rarity": "N",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "ジングルベルのラブリーサンタ帽"
     },
     {
       "cardNumber": "E2-66_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "トロピカルバスケットワンショルダー",
+      "brand": "HAPPY RAINBOW"
     },
     {
       "cardNumber": "E2-67_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "トロピカルバスケットスカート",
+      "brand": "HAPPY RAINBOW"
     },
     {
       "cardNumber": "E2-68_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "トロピカルバスケットシューズ",
+      "brand": "HAPPY RAINBOW"
     },
     {
       "cardNumber": "E2-69_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "トロピカルバスケットカチューシャ",
+      "brand": "HAPPY RAINBOW"
     },
     {
       "cardNumber": "E2-70_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちランドワンピース"
     },
     {
       "cardNumber": "E2-71_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちランドブーツ"
     },
     {
       "cardNumber": "E2-72_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちパラダイスカチューシャ"
     },
     {
       "cardNumber": "EP-001_N",
@@ -1300,7 +1332,8 @@
       "series": "プロモーション",
       "catalogGroup": "プロモーションカード",
       "source": "公式プロモーションカードリスト",
-      "name": "ホワイトサンタパーカー＆スカート"
+      "name": "ホワイトサンタパーカー＆スカート",
+      "brand": "Dreamy Crown"
     },
     {
       "cardNumber": "EP-040_R",
@@ -1308,7 +1341,8 @@
       "series": "プロモーション",
       "catalogGroup": "プロモーションカード",
       "source": "公式プロモーションカードリスト",
-      "name": "ホワイトサンタショートブーツ"
+      "name": "ホワイトサンタショートブーツ",
+      "brand": "Dreamy Crown"
     },
     {
       "cardNumber": "EP-041_R",
