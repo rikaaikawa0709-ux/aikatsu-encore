@@ -42,6 +42,7 @@ $("closeDialog").addEventListener("click", () => $("cardDialog").close());
 $("searchInput").addEventListener("input", renderCards);
 $("statusFilter").addEventListener("change", renderCards);
 $("groupFilter").addEventListener("change", renderCards);
+$("seriesFilter").addEventListener("change", renderCards);
 $("brandFilter").addEventListener("change", renderCards);
 $("sortFilter").addEventListener("change", renderCards);
 
@@ -77,6 +78,7 @@ tradeableQuickBtn.addEventListener("click", () => {
 $("clearFiltersBtn").addEventListener("click", () => {
   $("searchInput").value = "";
   $("groupFilter").value = "all";
+  $("seriesFilter").value = "all";
   $("statusFilter").value = "all";
   $("brandFilter").value = "all";
   $("sortFilter").value = "numberAsc";
@@ -301,10 +303,38 @@ function renderCards() {
   const q = $("searchInput").value.trim().toLowerCase();
   const f = $("statusFilter").value;
   const group = $("groupFilter").value;
+  const selectedSeries = $("seriesFilter").value;
   const brand = $("brandFilter").value;
   const sort = $("sortFilter").value;
 
   const selectedBrand = brand;
+
+  // カード情報に登録されている弾数から選択肢を自動生成する。
+  // 「1弾」「第1弾」などの表記ゆれは「1弾」にそろえる。
+  const getSeriesLabel = value => {
+    const raw = String(value || "").trim();
+    const match = raw.match(/第?\s*(\d+)\s*弾/);
+    return match ? `${Number(match[1])}弾` : raw;
+  };
+  const seriesOptions = [...new Set(
+    cards.map(c => getSeriesLabel(c.series)).filter(Boolean)
+  )].sort((a, b) => {
+    const an = a.match(/^(\d+)弾$/);
+    const bn = b.match(/^(\d+)弾$/);
+    if (an && bn) return Number(an[1]) - Number(bn[1]);
+    if (an) return -1;
+    if (bn) return 1;
+    return a.localeCompare(b, "ja");
+  });
+  $("seriesFilter").innerHTML = '<option value="all">すべての弾</option>' +
+    seriesOptions.map(value =>
+      `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`
+    ).join("");
+  if (seriesOptions.includes(selectedSeries)) {
+    $("seriesFilter").value = selectedSeries;
+  } else {
+    $("seriesFilter").value = "all";
+  }
 
   const brands = [
     ...new Set(
@@ -327,6 +357,7 @@ function renderCards() {
       `${c.cardNumber || ""} ${c.name || ""} ${c.series || ""} ${c.rarity || ""} ${c.catalogGroup || ""} ${c.brand || ""} ${c.memo || ""}`.toLowerCase();
 
     if (q && !text.includes(q)) return false;
+    if (selectedSeries !== "all" && getSeriesLabel(c.series) !== selectedSeries) return false;
     if (group !== "all" && (c.catalogGroup || "手動登録") !== group) return false;
     if (brand !== "all" && (c.brand || "") !== brand) return false;
     if (f === "owned" && !c.owned) return false;
