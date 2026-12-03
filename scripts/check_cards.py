@@ -233,6 +233,10 @@ def main():
     metadata_cards = []
     for number, item in found.items():
         merged = dict(item)
+        details = fetch_card_details(number, errors)
+        for key in ("name", "brand"):
+            if not merged.get(key) and details.get(key):
+                merged[key] = details[key]
         # カタログに手入力された名前・ブランド等は自動取得結果で上書きしない。
         for key, value in catalog_by_number.get(number, {}).items():
             if value not in (None, ""):
@@ -254,6 +258,47 @@ def main():
     if errors:
         print("警告: 一部の公式ページを確認できていません。")
 
+def fetch_card_details(number, errors):
+    """カード番号からカード名とブランドを取得する。"""
+    url = f"https://card-search.com/aikatsu-encore/cards/{number}"
 
+    try:
+        html = fetch(url)
+        name_match = re.search(
+            r"<h1[^>]*>(.*?)</h1>",
+            html,
+            re.I | re.S,
+        )
+
+        if not name_match:
+            return {}
+
+        name = re.sub(r"<[^>]+>", "", name_match.group(1))
+        name = " ".join(name.split())
+
+        text = plain_text(html)
+
+        brands = [
+            "Angely Sugar",
+            "Dreamy Crown",
+            "Maple Ribbon",
+            "FUTURING GIRL",
+            "SPICY AGEHA",
+            "HAPPY RAINBOW",
+            "LoLi GoThiC",
+        ]
+
+        result = {"name": name}
+
+        for brand in brands:
+            if brand.lower() in text.lower():
+                result["brand"] = brand
+                break
+
+        return result
+
+    except Exception as exc:
+        errors.append(f"カード情報取得失敗 {number}: {exc}")
+        return {}
 if __name__ == "__main__":
     main()
