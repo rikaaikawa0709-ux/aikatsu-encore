@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07 09:35",
+  "checkedAt": "2026-12-08 09:45",
   "cards": [
     {
       "cardNumber": "E1-01_PR",
@@ -862,6 +862,118 @@
       "name": "レジェンダリーチェックローファー"
     },
     {
+      "cardNumber": "E2-13_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ラベンダーティアードワンピース"
+    },
+    {
+      "cardNumber": "E2-14_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ラベンダーリボンウエッジソール"
+    },
+    {
+      "cardNumber": "E2-15_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ピンクパレードベスト"
+    },
+    {
+      "cardNumber": "E2-16_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ピンクパレードスカート"
+    },
+    {
+      "cardNumber": "E2-17_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ピンクパレードショートブーツ"
+    },
+    {
+      "cardNumber": "E2-31_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ホワイトサイバーノースリーブ"
+    },
+    {
+      "cardNumber": "E2-32_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "サイバーホットミニ"
+    },
+    {
+      "cardNumber": "E2-33_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "クロスベルトブーツ"
+    },
+    {
+      "cardNumber": "E2-34_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "テクノ風ジャージ"
+    },
+    {
+      "cardNumber": "E2-35_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "サイバープリーツスカート"
+    },
+    {
+      "cardNumber": "E2-36_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "サイバーラバーブーツ"
+    },
+    {
+      "cardNumber": "E2-37_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ブルーパレードトップス"
+    },
+    {
+      "cardNumber": "E2-38_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ブルーパレードスカート"
+    },
+    {
+      "cardNumber": "E2-39_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ブルーパレードブーツ"
+    },
+    {
       "cardNumber": "E2-42_PR",
       "rarity": "PR",
       "series": "2弾",
@@ -922,6 +1034,30 @@
       "name": "たまごっちプラネッツサンダル"
     },
     {
+      "cardNumber": "E2-55_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ルージュベアトップ"
+    },
+    {
+      "cardNumber": "E2-56_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ボルドーひらミニスカート"
+    },
+    {
+      "cardNumber": "E2-57_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "スタッズつきブーティー"
+    },
+    {
       "cardNumber": "E2-58_N",
       "rarity": "N",
       "series": "2弾",
@@ -944,6 +1080,30 @@
       "catalogGroup": "通常カード",
       "source": "公式カードリスト",
       "name": "ジングルベルのラブリーサンタ帽"
+    },
+    {
+      "cardNumber": "E2-61_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "パッションパレードトップス"
+    },
+    {
+      "cardNumber": "E2-62_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "パッションパレードスカート"
+    },
+    {
+      "cardNumber": "E2-63_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "パッションパレードニーハイブーツ"
     },
     {
       "cardNumber": "E2-66_PR",
@@ -1004,6 +1164,54 @@
       "catalogGroup": "通常カード",
       "source": "公式カードリスト",
       "name": "たまごっちパラダイスカチューシャ"
+    },
+    {
+      "cardNumber": "E2-79_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "イエローステージボレロ"
+    },
+    {
+      "cardNumber": "E2-80_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "イエローステージスカート"
+    },
+    {
+      "cardNumber": "E2-81_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "イエローステージパンプス"
+    },
+    {
+      "cardNumber": "E2-82_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "イエローパレードショートベスト"
+    },
+    {
+      "cardNumber": "E2-83_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "イエローパレードスカート"
+    },
+    {
+      "cardNumber": "E2-84_N",
+      "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "イエローパレードスニーカー"
     },
     {
       "cardNumber": "EP-001_N",
@@ -1365,7 +1573,7 @@
       "rarity": "N",
       "series": "プロモーション",
       "catalogGroup": "プロモーションカード",
-      "source": "公式ニュース",
+      "source": "公式プロモーションカードリスト",
       "name": "ピンクパレードベスト"
     }
   ]
