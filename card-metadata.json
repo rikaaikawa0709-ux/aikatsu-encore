@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09 09:50",
+  "checkedAt": "2026-12-10 10:02",
   "cards": [
     {
       "cardNumber": "E1-01_PR",
@@ -846,6 +846,33 @@
       "name": "スイートレストランリボン"
     },
     {
+      "cardNumber": "E2-08_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "エンジェリースタートップス",
+      "brand": "Angely Sugar"
+    },
+    {
+      "cardNumber": "E2-09_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "エンジェリースタースカート",
+      "brand": "Angely Sugar"
+    },
+    {
+      "cardNumber": "E2-10_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "エンジェリースターパンプス",
+      "brand": "Angely Sugar"
+    },
+    {
       "cardNumber": "E2-11_R",
       "rarity": "R",
       "series": "2弾",
@@ -900,6 +927,92 @@
       "catalogGroup": "通常カード",
       "source": "公式カードリスト",
       "name": "ピンクパレードショートブーツ"
+    },
+    {
+      "cardNumber": "E2-21_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "パイロットガールジャケット",
+      "brand": "FUTURING GIRL"
+    },
+    {
+      "cardNumber": "E2-22_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "パイロットガールスカート",
+      "brand": "FUTURING GIRL"
+    },
+    {
+      "cardNumber": "E2-23_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "パイロットガールブーツ",
+      "brand": "FUTURING GIRL"
+    },
+    {
+      "cardNumber": "E2-24_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "パイロットガールアクセサリー"
+    },
+    {
+      "cardNumber": "E2-25_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ゴシックスタートップス",
+      "brand": "LoLi GoThiC"
+    },
+    {
+      "cardNumber": "E2-26_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ゴシックスターフリルスカート",
+      "brand": "LoLi GoThiC"
+    },
+    {
+      "cardNumber": "E2-27_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ゴシックスターシューズ",
+      "brand": "LoLi GoThiC"
+    },
+    {
+      "cardNumber": "E2-28_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ダンススタートップス"
+    },
+    {
+      "cardNumber": "E2-29_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ダンススターショーパン"
+    },
+    {
+      "cardNumber": "E2-30_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ダンススターブーツ"
     },
     {
       "cardNumber": "E2-31_N",
@@ -1034,6 +1147,57 @@
       "name": "たまごっちプラネッツサンダル"
     },
     {
+      "cardNumber": "E2-49_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "グリッターバイオレットコルセット",
+      "brand": "SPICY AGEHA"
+    },
+    {
+      "cardNumber": "E2-50_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "グリッターバイオレットスカート",
+      "brand": "SPICY AGEHA"
+    },
+    {
+      "cardNumber": "E2-51_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "グリッターバイオレットサンダル",
+      "brand": "SPICY AGEHA"
+    },
+    {
+      "cardNumber": "E2-52_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "サングリアスタートップス"
+    },
+    {
+      "cardNumber": "E2-53_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "サングリアスタースカート"
+    },
+    {
+      "cardNumber": "E2-54_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "サングリアスターブーツ"
+    },
+    {
       "cardNumber": "E2-55_N",
       "rarity": "N",
       "series": "2弾",
@@ -1164,6 +1328,57 @@
       "catalogGroup": "通常カード",
       "source": "公式カードリスト",
       "name": "たまごっちパラダイスカチューシャ"
+    },
+    {
+      "cardNumber": "E2-73_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ハッピーファンキーベスト",
+      "brand": "HAPPY RAINBOW"
+    },
+    {
+      "cardNumber": "E2-74_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ハッピーファンキースカート",
+      "brand": "HAPPY RAINBOW"
+    },
+    {
+      "cardNumber": "E2-75_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ハッピーファンキーブーツ",
+      "brand": "HAPPY RAINBOW"
+    },
+    {
+      "cardNumber": "E2-76_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ヴィヴィッドスタートップス"
+    },
+    {
+      "cardNumber": "E2-77_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ヴィヴィッドスタースカート"
+    },
+    {
+      "cardNumber": "E2-78_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "ヴィヴィッドスターサンダル"
     },
     {
       "cardNumber": "E2-79_N",

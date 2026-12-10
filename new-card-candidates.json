@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09 09:50",
+  "checkedAt": "2026-12-10 10:02",
   "source": "https://dcd.aikatsu.com/encore/news/",
   "candidates": [
     {
@@ -25,6 +25,27 @@
     },
     {
       "cardNumber": "E2-07_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-08_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-09_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-10_R",
       "rarity": "R",
       "series": "2弾",
       "catalogGroup": "通常カード",
@@ -77,6 +98,76 @@
     {
       "cardNumber": "E2-17_N",
       "rarity": "N",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-21_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-22_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-23_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-24_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-25_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-26_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-27_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-28_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-29_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-30_R",
+      "rarity": "R",
       "series": "2弾",
       "catalogGroup": "通常カード",
       "source": "公式カードリスト"
@@ -194,6 +285,48 @@
       "source": "公式カードリスト"
     },
     {
+      "cardNumber": "E2-49_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-50_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-51_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-52_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-53_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-54_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
       "cardNumber": "E2-55_N",
       "rarity": "N",
       "series": "2弾",
@@ -301,6 +434,48 @@
     {
       "cardNumber": "E2-72_PR",
       "rarity": "PR",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-73_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-74_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-75_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-76_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-77_R",
+      "rarity": "R",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-78_R",
+      "rarity": "R",
       "series": "2弾",
       "catalogGroup": "通常カード",
       "source": "公式カードリスト"
