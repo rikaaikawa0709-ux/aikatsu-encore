@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10 10:02",
+  "checkedAt": "2026-12-11 09:55",
   "cards": [
     {
       "cardNumber": "E1-01_PR",
@@ -811,6 +811,27 @@
       "name": "イエローブロッサムブーツ"
     },
     {
+      "cardNumber": "E2-01_PR",
+      "rarity": "PR",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-02_PR",
+      "rarity": "PR",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-03_PR",
+      "rarity": "PR",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
       "cardNumber": "E2-04_R",
       "rarity": "R",
       "series": "2弾",
@@ -927,6 +948,20 @@
       "catalogGroup": "通常カード",
       "source": "公式カードリスト",
       "name": "ピンクパレードショートブーツ"
+    },
+    {
+      "cardNumber": "E2-19_PR",
+      "rarity": "PR",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-20_PR",
+      "rarity": "PR",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
     },
     {
       "cardNumber": "E2-21_R",
