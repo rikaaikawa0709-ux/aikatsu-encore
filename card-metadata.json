@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11 09:55",
+  "checkedAt": "2026-12-12 09:56",
   "cards": [
     {
       "cardNumber": "E1-01_PR",
@@ -815,21 +815,24 @@
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちスカイトップス"
     },
     {
       "cardNumber": "E2-02_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちスカイスカート"
     },
     {
       "cardNumber": "E2-03_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちスカイサンダル"
     },
     {
       "cardNumber": "E2-04_R",
@@ -950,18 +953,27 @@
       "name": "ピンクパレードショートブーツ"
     },
     {
+      "cardNumber": "E2-18_ER",
+      "rarity": "ER",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
       "cardNumber": "E2-19_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちウォーターワンピース"
     },
     {
       "cardNumber": "E2-20_PR",
       "rarity": "PR",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "たまごっちウォーターパンプス"
     },
     {
       "cardNumber": "E2-21_R",
@@ -1120,6 +1132,22 @@
       "catalogGroup": "通常カード",
       "source": "公式カードリスト",
       "name": "ブルーパレードブーツ"
+    },
+    {
+      "cardNumber": "E2-40_ER",
+      "rarity": "ER",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト",
+      "name": "スノープリンセス",
+      "brand": "LoLi GoThiC"
+    },
+    {
+      "cardNumber": "E2-41_ER",
+      "rarity": "ER",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
     },
     {
       "cardNumber": "E2-42_PR",
@@ -1305,6 +1333,20 @@
       "name": "パッションパレードニーハイブーツ"
     },
     {
+      "cardNumber": "E2-64_ER",
+      "rarity": "ER",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
+      "cardNumber": "E2-65_ER",
+      "rarity": "ER",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
+    },
+    {
       "cardNumber": "E2-66_PR",
       "rarity": "PR",
       "series": "2弾",
@@ -1462,6 +1504,13 @@
       "catalogGroup": "通常カード",
       "source": "公式カードリスト",
       "name": "イエローパレードスニーカー"
+    },
+    {
+      "cardNumber": "E2-85_ER",
+      "rarity": "ER",
+      "series": "2弾",
+      "catalogGroup": "通常カード",
+      "source": "公式カードリスト"
     },
     {
       "cardNumber": "EP-001_N",
@@ -1817,6 +1866,30 @@
       "catalogGroup": "プロモーションカード",
       "source": "公式プロモーションカードリスト",
       "name": "たまごっちパラダイスカチューシャ"
+    },
+    {
+      "cardNumber": "EP-050_N",
+      "rarity": "N",
+      "series": "プロモーション",
+      "catalogGroup": "プロモーションカード",
+      "source": "公式プロモーションカードリスト",
+      "name": "ジョイフルクリスマスドレス"
+    },
+    {
+      "cardNumber": "EP-051_N",
+      "rarity": "N",
+      "series": "プロモーション",
+      "catalogGroup": "プロモーションカード",
+      "source": "公式プロモーションカードリスト",
+      "name": "ジョイフルクリスマスブーツ"
+    },
+    {
+      "cardNumber": "EP-052_N",
+      "rarity": "N",
+      "series": "プロモーション",
+      "catalogGroup": "プロモーションカード",
+      "source": "公式プロモーションカードリスト",
+      "name": "ジョイフルクリスマス"
     },
     {
       "cardNumber": "EP-076_N",
