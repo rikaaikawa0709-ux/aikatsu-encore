@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12 09:56",
+  "checkedAt": "2026-12-13 10:07",
   "cards": [
     {
       "cardNumber": "E1-01_PR",
@@ -957,7 +957,9 @@
       "rarity": "ER",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "エンジェルアリス",
+      "brand": "Angely Sugar"
     },
     {
       "cardNumber": "E2-19_PR",
@@ -1147,7 +1149,8 @@
       "rarity": "ER",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "ソウルマリオネット"
     },
     {
       "cardNumber": "E2-42_PR",
@@ -1337,14 +1340,16 @@
       "rarity": "ER",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "ローズガラスプリンセス"
     },
     {
       "cardNumber": "E2-65_ER",
       "rarity": "ER",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "羽衣プリンセス"
     },
     {
       "cardNumber": "E2-66_PR",
@@ -1510,7 +1515,8 @@
       "rarity": "ER",
       "series": "2弾",
       "catalogGroup": "通常カード",
-      "source": "公式カードリスト"
+      "source": "公式カードリスト",
+      "name": "クララキャロル"
     },
     {
       "cardNumber": "EP-001_N",
